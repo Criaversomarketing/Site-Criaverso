@@ -1,0 +1,6 @@
+{
+  "name": "Criaverso Marketing",
+  "description": "Criaverso Marketing & Soluções: gestão de tráfego pago, marketing de conteúdo, branding, identidade visual, páginas e aplicações web e consultoria comercial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
